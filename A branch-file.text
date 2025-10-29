@@ -1,0 +1,9 @@
+Explanation of the code:
+#include <iostream>: This line includes the iostream library, which provides functionalities for input and output operations, such as printing to the console (std::cout) and reading from the console (std::cin).
+int main() { ... }: This defines the main function, which is the entry point of every C++ program. Program execution always starts here. The int indicates that the function returns an integer value.
+std::cout << "Hello World!" << std::endl;:
+std::cout is the standard output stream object, used to print data to the console.
+<< is the insertion operator, used to insert data into the output stream.
+"Hello World!" is a string literal that will be printed.
+std::endl inserts a newline character and flushes the output buffer, effectively moving the cursor to the next line in the console.
+return 0;: This statement indicates that the main function has completed successfully. A return value of 0 is conventionally used to signify success, while non-zero values typically indicate an error.
